@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Grains Basket Organic – traditional rice, millets, pulses and natural cold-pressed oils in Bengaluru.">
+<title>Grains Basket Organic | Pure Food. Honest Living.</title>
+<style>
+:root{--green:#14552e;--deep:#083d22;--leaf:#347b3d;--gold:#d6a62b;--cream:#fff9e9;--ink:#243328;--muted:#667267}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fbf8ee;line-height:1.6}
+a{color:inherit}.topbar{background:var(--deep);color:#fff;padding:9px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.9rem}.topbar a{text-decoration:none}
+header{background:rgba(255,251,239,.97);position:sticky;top:0;z-index:10;border-bottom:1px solid #eadfbd;box-shadow:0 3px 14px #173c1a12}
+.nav{max-width:1180px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--green);font-weight:800;font-family:Georgia,serif;font-size:1.35rem;line-height:1.05}.logo{width:48px;height:48px;border-radius:50%;background:linear-gradient(145deg,#f5d66c,#fff3c9);display:grid;place-items:center;color:var(--green);font-size:1.8rem;border:2px solid var(--gold)}.navlinks{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.navlinks a{text-decoration:none;font-weight:700;font-size:.94rem}.navlinks a:hover{color:#9a7110}.btn{display:inline-block;background:var(--green);color:white;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid var(--green);transition:.2s}.btn:hover{transform:translateY(-1px)}.btn.gold{background:var(--gold);border-color:var(--gold);color:#1f321f}.btn.light{background:#fff8df;border-color:#e6d18a;color:#14552e}.btn.light:hover{background:#fffdf3;border-color:#d6a62b;color:#083d22}.brand-logo{width:88px;height:88px;object-fit:contain;display:block;border-radius:12px}.brand-caption{font:italic 700 .88rem Georgia,serif;color:#55704a;line-height:1.35;max-width:170px}
+.hero{background:linear-gradient(90deg,rgba(255,249,233,.91),rgba(244,237,206,.73)),url("assets/natural_grains_background.png") center/cover no-repeat;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#8d9d5720 1px,transparent 1px);background-size:18px 18px;opacity:.55}.hero-inner{position:relative;max-width:1180px;margin:auto;padding:78px 24px 72px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px}.eyebrow{color:#98700d;text-transform:uppercase;letter-spacing:2px;font-weight:800;font-size:.8rem}.hero h1{font-family:Georgia,serif;color:var(--green);font-size:clamp(2.5rem,5vw,4.7rem);line-height:1.02;margin:12px 0}.hero h1 span{color:#9a7416}.hero p{font-size:1.15rem;max-width:610px;color:#465344}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.hero-art{min-height:340px;border-radius:48% 52% 45% 55%;background:linear-gradient(145deg,#f5e4ae,#d9e6bd);display:flex;align-items:center;justify-content:center;position:relative;box-shadow:inset 0 0 0 12px #fff9e5aa,0 18px 45px #31552a20}.hero-art .grain{font-size:clamp(5rem,12vw,9rem);filter:drop-shadow(0 12px 8px #72511a33)}.floating{position:absolute;background:#fffdf3;border:1px solid #ead9a5;border-radius:16px;padding:12px 16px;font-weight:700;color:var(--green);box-shadow:0 8px 25px #4c5c3020}.float-one{top:12%;left:-3%}.float-two{bottom:10%;right:-2%}
+.wrap{max-width:1180px;margin:auto;padding:64px 22px}.section-head{text-align:center;margin-bottom:32px}.section-head .eyebrow{margin-bottom:5px}.section-head h2{font:700 clamp(2rem,3.5vw,2.8rem) Georgia,serif;color:var(--green);margin:0}.section-head p{color:var(--muted);margin:8px auto 0;max-width:680px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{background:#fffdf6;border:1px solid #e9dfc5;border-radius:20px;padding:24px 20px;box-shadow:0 8px 22px #273b2110}.card .emoji{font-size:2.6rem}.card h3{font:700 1.25rem Georgia,serif;color:var(--green);margin:8px 0}.card p{color:#5d685d;margin:0;font-size:.95rem}
+.band{background:var(--deep);color:#fff}.band-inner{max-width:1180px;margin:auto;padding:42px 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.band h3{color:#f3d47d;font:700 1.25rem Georgia,serif;margin:0 0 7px}.band p{margin:0;color:#e7efdf}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.about-panel{background:#f0ebd6;border-radius:24px;padding:32px}.about-panel h2,.malt h2,.contact h2{font:700 2rem Georgia,serif;color:var(--green);margin-top:0}.ticks{padding:0;list-style:none}.ticks li{margin:10px 0}.ticks li:before{content:"✓";color:#2e793d;font-weight:900;margin-right:10px}
+.pill{display:inline-block;background:#e5edcf;color:var(--green);padding:5px 12px;border-radius:99px;font-size:.85rem;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{background:#fffdf6;border-radius:16px;padding:20px;border:1px solid #e9dfc5}.step b{display:block;color:var(--green);margin-bottom:6px}
+.contact{background:#fffdf6;border:1px solid #e9dfc5;border-radius:24px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:25px}.contact a{color:var(--green);font-weight:700;text-decoration:none}.contact-list{list-style:none;padding:0;margin:0}.contact-list li{margin:13px 0}.contact-list span{display:inline-block;width:28px}
+footer{background:#07391f;color:#edf4e8;padding:30px 22px;text-align:center}footer a{color:#f2d77d;text-decoration:none}footer small{display:block;color:#cbd9c8;margin-top:9px}
+.notice{font-size:.84rem;color:#6a7166;background:#f4f0e3;border-left:4px solid var(--gold);padding:12px 15px;border-radius:8px;margin-top:18px}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}.hero-inner{grid-template-columns:1fr}.hero-art{min-height:260px}.nav{align-items:flex-start;flex-direction:column}.navlinks{gap:14px}.band-inner{grid-template-columns:1fr}.split,.malt,.contact{grid-template-columns:1fr}}
+@media(max-width:560px){.topbar{font-size:.8rem}.cards,.steps{grid-template-columns:1fr}.wrap{padding:46px 17px}.hero-inner{padding:55px 18px}.hero-art{min-height:220px}.float-one{left:0}.float-two{right:0}.navlinks{gap:10px 15px}.navlinks a{font-size:.86rem}.brand{font-size:1.15rem}}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div>🌿 Pure Food. Honest Living. A Return to Our Roots.</div>
+  <div><a href="tel:+917483389656">☎ +91 74833 89656</a> &nbsp; | &nbsp; <a href="https://www.instagram.com/grainsbasketorganic/" target="_blank" rel="noopener">@grainsbasketorganic</a></div>
+</div>
+<header>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="#home"><img class="brand-logo" src="assets/grains_basket_organic_original_logo.jpg" alt="Grains Basket Organic original circular logo"><span class="brand-caption">Rooted in Nature,<br>Inspired by Tradition.</span></a>
+    <div class="navlinks">
+      <a href="#home">Home</a><a href="#products">Products</a><a href="#why-us">Why Us</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a class="btn light" target="_blank" rel="noopener" href="https://wa.me/917483389656?text=Hello%20Grains%20Basket%20Organic%2C%20I%20would%20like%20to%20know%20about%20your%20products.">Enquire / Order</a>
+    </div>
+  </nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">Rooted in nature • Inspired by tradition</div>
+      <h1>Good food.<br><span>Good health.</span><br>Better living.</h1>
+      <p>Discover traditional rice, wholesome millets, everyday pulses and natural cold-pressed oils—carefully sourced for your kitchen by Grains Basket Organic.</p>
+      <div class="hero-actions"><a class="btn" href="#products">Explore our products</a><a class="btn light" target="_blank" rel="noopener" href="https://wa.me/917483389656?text=Hello%2C%20please%20share%20the%20Grains%20Basket%20Organic%20product%20catalogue.">WhatsApp us</a></div>
+    </div>
+    <div class="hero-art" aria-label="Illustration of grains and healthy food"><div class="grain">🌾</div><div class="floating float-one">Traditional grains</div><div class="floating float-two">Naturally wholesome</div></div>
+  </div>
+</section>
+<section class="wrap" id="products">
+  <div class="section-head"><div class="eyebrow">Explore our range</div><h2>Our Products</h2><p>Everyday staples and traditional ingredients for a thoughtfully stocked kitchen.</p></div>
+  <div class="cards">
+    <article class="card"><div class="emoji">🌾</div><h3>Rice</h3><p>Explore traditional varieties such as Rajamudi, unpolished Sona Masuri and red rice.</p></article>
+    <article class="card"><div class="emoji">🌱</div><h3>Millets</h3><p>Ragi, foxtail millet (Navane), pearl millet (Bajra), jowar and other traditional grains.</p></article>
+    <article class="card"><div class="emoji">🥣</div><h3>Pulses &amp; Dals</h3><p>Everyday pantry staples including toor dal, urad dal and other pulses.</p></article>
+    <article class="card"><div class="emoji">🫙</div><h3>Natural Oils</h3><p>Natural and cold-pressed oil selections for your home and kitchen.</p></article>
+  </div>
+  <p class="notice">Looking for a particular grain, pack size or current price? Contact us for the latest product catalogue and availability.</p>
+</section>
+<section class="band" id="why-us"><div class="band-inner">
+  <div><h3>Traditional food choices</h3><p>Bring familiar grains, millets and pulses into everyday meals.</p></div>
+  <div><h3>Careful sourcing</h3><p>We work with suppliers and farmers and aim for clear product information and responsible sourcing.</p></div>
+  <div><h3>Personal service</h3><p>Contact us directly for product details, orders and assistance.</p></div>
+</div></section>
+<section class="wrap" id="about">
+  <div class="split">
+    <div class="about-panel"><div class="eyebrow">Our story</div><h2>About Grains Basket Organic</h2><p>Grains Basket Organic is a Bengaluru-based food brand focused on bringing traditional food staples closer to households. Our range includes rice, millets, pulses and natural oils, sourced through suppliers and farmers.</p><p>Our brand belief is simple: good food begins with thoughtful choices and respect for traditional ingredients.</p><strong style="color:var(--green);font-family:Georgia,serif">Pure Food. Honest Living. A Return to Our Roots.</strong></div>
+    <div><div class="eyebrow">Our promise</div><h2 style="font:700 2.2rem Georgia,serif;color:var(--green)">Tradition in every kitchen.</h2><p>We want to make it easier for families to discover and enjoy a variety of traditional grains and everyday pantry essentials.</p><ul class="ticks"><li>A range of traditional grains and staples</li><li>Product information shared on request</li><li>Direct ordering through phone and WhatsApp</li><li>Serving Bengaluru and nearby customers</li></ul></div>
+  </div>
+</section>
+<section class="wrap" id="contact">
+  <div class="contact">
+    <div><div class="eyebrow">We'd love to hear from you</div><h2>Contact &amp; Orders</h2><p>Have a question about our products or want to place an order? Call or WhatsApp us.</p><a class="btn light" target="_blank" rel="noopener" href="https://wa.me/917483389656?text=Hello%20Grains%20Basket%20Organic%2C%20I%20would%20like%20to%20place%20an%20order.">Chat on WhatsApp</a></div>
+    <div><ul class="contact-list">
+      <li><span>📞</span><a href="tel:+917483389656">+91 74833 89656</a></li>
+      <li><span>📷</span><a href="https://www.instagram.com/grainsbasketorganic/" target="_blank" rel="noopener">@grainsbasketorganic</a></li>
+      <li><span>📍</span>Thalaghattapura, Bengaluru, Karnataka</li>
+    </ul><p style="color:var(--muted);font-size:.9rem">For current product prices, delivery coverage and availability, please contact us directly.</p></div>
+  </div>
+</section>
+</main>
+<footer>
+  <strong style="font:700 1.45rem Georgia,serif">GRAINS BASKET ORGANIC</strong>
+  <p>Pure Food. Honest Living. A Return to Our Roots.</p>
+  <p><a href="tel:+917483389656">+91 74833 89656</a> &nbsp; • &nbsp; <a href="https://www.instagram.com/grainsbasketorganic/" target="_blank" rel="noopener">Instagram</a> &nbsp; • &nbsp; Bengaluru, Karnataka</p>
+  <small>© <span id="year">2026</span> Grains Basket Organic. All rights reserved.</small>
+</footer>
+</body>
+</html>
